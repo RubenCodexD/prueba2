@@ -1,3 +1,4 @@
+# Y SI NO QUIERO ARREGLAR NADA 😂
 import time
 import random
 import os
