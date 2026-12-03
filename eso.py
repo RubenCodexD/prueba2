@@ -1,0 +1,5 @@
+print("💻 Analizando...")
+print("❤️ Buscando una persona especial...")
+print("🔍 Persona encontrada...")
+print("🥰 Eres tú.")
+print("✨ Sistema feliz.")
